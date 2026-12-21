@@ -12,8 +12,8 @@ pip install -r requirements.txt
 
 Please download the pretrained TASC model and place it in the designated checkpoint directory.
 
-- **stage1:** [Google Drive](https://drive.google.com)
-- **U3D:** [Google Drive](https://drive.google.com)
+- **stage1:** [Google Drive](https://drive.google.com/file/d/1Mbd6KToXyfl3klFVxjx5lUh6CjRB2qmT/view?usp=drive_link)
+- **U3D:** [Google Drive](https://drive.google.com/file/d/1NBN1tyUeK-bdC7_0MRZSBk999eGTCKM_/view?usp=drive_link)
 
 ## Inference
 
