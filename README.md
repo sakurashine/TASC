@@ -1,3 +1,9 @@
+## TODO
+
+- [x] Release inferencing code.
+- [x] Release pretrained models.
+- [ ] Release post-processing code.
+
 ## Requirements
 
 The implementation is based on Python and PyTorch.
